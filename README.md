@@ -27,7 +27,6 @@
 class Hicham:
     role      = "Software Engineering Student @ 1337 Khouribga (42 Network)"
     focus     = ["Backend", "APIs", "Databases", "Full-Stack"]
-    leading   = "WeDesign Club (President)"
     stack     = ["FastAPI", "PostgreSQL", "React", "TypeScript", "Docker"]
     also_does = ["Video editing", "Motion graphics", "Thumbnail design"]
     status    = "Learning, building, and pushing my backend skills further"
