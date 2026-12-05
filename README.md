@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hicham%20Fhad&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%C2%B7%20Full-Stack%20%C2%B7%20Creative%20Developer&descSize=18&descAlignY=58" alt="header" />
 
 <a href="https://github.com/HichamLuffy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+engineering+student+%40+1337+Khouribga;Building+APIs+with+FastAPI+%2B+PostgreSQL;Shipping+full-stack+apps+with+React+%2B+TypeScript;President+of+the+WeDesign+Club;Developer+who+also+edits+video+%26+motion" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+engineering+student+%40+1337+Khouribga;Building+APIs+with+FastAPI+%2B+PostgreSQL;Shipping+full-stack+apps;Developer+who+also+edits+video+%26+motion" alt="Typing SVG" />
 </a>
 
 <br/>
