@@ -6,9 +6,6 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=hichamluffy&label=Profile%20Views&color=0e75b6&style=flat-square&animation=blink)](https://github.com/HichamLuffy)
 [![Last Commit](https://img.shields.io/github/last-commit/hichamluffy/website-project?style=flat-square&color=blueviolet)](https://github.com/HichamLuffy)
 
-> *Turning coffee into code and dreams into reality* ☕✨
-
-
 [![Elite 1337 rank](https://www.elite-1337.app/api/card/190209.svg?t=UgRuJ81umnSDAx3C7b59NV_OO0x_u4wKz68szsKjfsM&theme=dark&accent=sky&font=menlo)](https://www.elite-1337.app)
 
 
